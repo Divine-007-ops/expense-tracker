@@ -70,4 +70,3 @@ expense-tracker/
 * Save and load expenses from a file (CSV or JSON) so data persists between runs.
 * Add category-wise expense filtering and summaries.
 * Handle non-numeric input exceptions gracefully.
-*
